@@ -1,6 +1,6 @@
 import HeaderInteractive from './HeaderInteractive'
-import { ToastAction } from './ToastProvider'
-import { getHeaderData } from '@/app/(frontend)/data/header'
+import { ToastAction } from '../ToastProvider'
+import { getHeaderData } from '@/app/data/header'
 
 export default async function Header() {
   const { title, navLinks } = await getHeaderData()

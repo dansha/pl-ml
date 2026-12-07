@@ -1,5 +1,5 @@
 import ChannelBox from './ChannelBox'
-import { getChannelsData } from '@/app/(frontend)/data/home-page'
+import { getChannelsData } from '@/app/data/home-page'
 
 export default async function ChannelsList() {
   const channelsData = await getChannelsData()

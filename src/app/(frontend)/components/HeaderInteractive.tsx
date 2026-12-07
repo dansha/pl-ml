@@ -2,7 +2,7 @@
 
 import { Menu, Phone, Search, X } from 'lucide-react'
 import { useState } from 'react'
-import { useToast } from './ToastProvider'
+import { useToast } from '../ToastProvider'
 
 const mobileNavigation = [
   'Destinations',
